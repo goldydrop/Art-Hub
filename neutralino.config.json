@@ -1,0 +1,15 @@
+{
+	"applicationId": "art.reference.hub",
+	"defaultMode": "window",
+	"documentRoot": "/",
+	"url": "/index.html",
+	"enableServer": true,
+	"modes": {
+		"window": {
+			"title": "Art Hub | Refrences to study with 📍",
+			"width": 1000,
+			"height": 750,
+			"enableInspector": false
+		}
+	}
+}
